@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Basic Mathematics",
+    "description": "Arithmetic basics for beginners.",
+    "modules": [
+      {
+        "id": 11,
+        "title": "Numbers & Addition",
+        "lessons": [
+          {
+            "id": 111,
+            "title": "Understanding Numbers",
+            "text": "Numbers are symbols used to represent quantity. This lesson introduces numerals and counting.",
+            "image": null,
+            "audio": null,
+            "quiz": {
+              "questions": [
+                {
+                  "q": "What is 2 + 2?",
+                  "choices": ["3", "4", "5", "22"],
+                  "answerIndex": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Intro to Agriculture",
+    "description": "Practical farming basics for smallholders.",
+    "modules": [
+      {
+        "id": 21,
+        "title": "Soil & Seeds",
+        "lessons": [
+          {
+            "id": 211,
+            "title": "Soil Types",
+            "text": "Soils can be sandy, loamy or clay. Understanding soil helps crop selection.",
+            "image": null,
+            "audio": null,
+            "quiz": null
+          }
+        ]
+      }
+    ]
+  }
+]
